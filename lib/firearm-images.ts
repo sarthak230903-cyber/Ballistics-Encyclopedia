@@ -1,0 +1,40 @@
+const firearmImageMap: Record<string, string> = {
+  "ak-47": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ak47real.jpg",
+  "m4a1": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Coltm4a1.jpg",
+  "m16a4": "https://upload.wikimedia.org/wikipedia/commons/6/66/M16A4_noBG.png",
+  "ar-15": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AR-15-STAG-15-RightSide.jpg",
+  "scar-l": "https://upload.wikimedia.org/wikipedia/commons/6/63/FN_SCAR-L_STD.png",
+  "scar-h": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FN_SCAR-H.png",
+  "aug": "https://upload.wikimedia.org/wikipedia/commons/8/84/Steyr_AUG_A1_508mm_04.jpg",
+  "famas": "https://upload.wikimedia.org/wikipedia/commons/7/7b/FAMAS_F1_G2.png",
+  "g36": "https://upload.wikimedia.org/wikipedia/commons/4/42/HK_G36K_noBG.png",
+  "hk416": "https://upload.wikimedia.org/wikipedia/commons/0/0f/HK416N.png",
+  "glock-19": "https://upload.wikimedia.org/wikipedia/commons/8/81/Glock_19_4th_Generation.jpg",
+  "glock-17": "https://upload.wikimedia.org/wikipedia/commons/4/44/GLOCK_17_Gen_4.jpg",
+  "beretta-m9": "https://upload.wikimedia.org/wikipedia/commons/0/05/Beretta_92FS_inox.jpg",
+  "desert-eagle": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Desert_Eagle_Chrome.jpg",
+  "colt-m1911": "https://upload.wikimedia.org/wikipedia/commons/8/80/M1911A1_Colt_USA_pistol.jpg",
+  "sig-p320": "https://upload.wikimedia.org/wikipedia/commons/a/a2/SIG_Sauer_P320.jpg",
+  "walther-ppk": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Walther_PPK-L.jpg",
+  "cz-75": "https://upload.wikimedia.org/wikipedia/commons/8/8f/CZ_75_SP-01.jpg",
+  "makarov-pm": "https://upload.wikimedia.org/wikipedia/commons/6/67/Makarov_PM.jpg",
+  "sw-mp-20": "https://upload.wikimedia.org/wikipedia/commons/e/e4/MP_9mm.jpg",
+  "remington-870": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Remington_870.JPG",
+  "mossberg-500": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mossberg500.jpg",
+  "spas-12": "https://upload.wikimedia.org/wikipedia/commons/7/75/Franchi_SPAS_12.jpg",
+  "benelli-m4": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Benelli_M4_Super_90.jpg",
+  "mp5": "https://upload.wikimedia.org/wikipedia/commons/4/47/H%26K_MP5A3.jpg",
+  "uzi": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Uzi_of_the_Israeli_armed_forces.jpg",
+  "p90": "https://upload.wikimedia.org/wikipedia/commons/0/04/FN_P90_with_suppressor.jpg",
+  "mp7": "https://upload.wikimedia.org/wikipedia/commons/c/c9/MP7A1.jpg",
+  "kriss-vector": "https://upload.wikimedia.org/wikipedia/commons/2/2b/KRISS_Vector.jpg",
+  "barrett-m82": "https://upload.wikimedia.org/wikipedia/commons/0/0f/M82A1_barrett.jpeg",
+  "awm": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Accuracy_International_Arctic_Warfare_Magnum.jpg",
+  "dragunov-svd": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Dragunov_Sniper_Rifle.jpg",
+  "remington-700": "https://upload.wikimedia.org/wikipedia/commons/0/00/Remington_Model_700.JPG",
+  "cheytac-m200": "https://upload.wikimedia.org/wikipedia/commons/7/7f/CheyTac_M200_Intervention.JPG"
+};
+
+export function resolveFirearmImage(id: string, fallback: string) {
+  return firearmImageMap[id] ?? fallback;
+}

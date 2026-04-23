@@ -1,0 +1,35 @@
+id,name,fullName,manufacturer,type,caliber,action,weight,barrelLength,overallLength,magazineCapacity,countryOfOrigin,countryFlag,yearIntroduced,muzzleVelocity,muzzleVelocityNum,muzzleEnergy,muzzleEnergyNum,effectiveRange,effectiveRangeNum,maxRange,maxRangeNum,rateOfFire,rateOfFireNum
+AR01,AK-47,Avtomat Kalashnikova 1947,Izhmash,Assault Rifle,7.62x39mm,"Gas-operated, rotating bolt",3.47 kg,415 mm,880 mm,30,Soviet Union,🇷🇺,1949,715 m/s,715,2010 J,2010,350 m,350,800 m,800,600 rpm,600
+AR02,M4A1,M4A1 Carbine,Colt,Assault Rifle,5.56x45mm NATO,"Gas-operated, direct impingement",3.01 kg,368 mm,838 mm,30,USA,🇺🇸,1994,910 m/s,910,1745 J,1745,500 m,500,600 m,600,700-950 rpm,825
+AR03,M16A4,M16A4 Rifle,Colt / FN Herstal,Assault Rifle,5.56x45mm NATO,"Gas-operated, direct impingement",3.26 kg,508 mm,1003 mm,30,USA,🇺🇸,1998,948 m/s,948,1780 J,1780,550 m,550,800 m,800,700-900 rpm,800
+AR04,AR-15,ArmaLite Rifle 15,Colt,Assault Rifle,5.56x45mm NATO,"Gas-operated, direct impingement",2.97 kg,406 mm,980 mm,30,USA,🇺🇸,1958,975 m/s,975,1700 J,1700,450 m,450,600 m,600,Semi-auto,60
+AR05,SCAR-L,Special Operations Forces Combat Assault Rifle - Light,FN Herstal,Assault Rifle,5.56x45mm NATO,Short-stroke gas piston,3.29 kg,355 mm,902 mm,30,Belgium,🇧🇪,2004,870 m/s,870,1650 J,1650,300 m,300,500 m,500,625 rpm,625
+AR06,SCAR-H,Special Operations Forces Combat Assault Rifle - Heavy,FN Herstal,Battle Rifle,7.62x51mm NATO,Short-stroke gas piston,3.58 kg,406 mm,965 mm,20,Belgium,🇧🇪,2004,714 m/s,714,3300 J,3300,600 m,600,800 m,800,600 rpm,600
+AR07,AUG,Steyr AUG,Steyr Mannlicher,Assault Rifle,5.56x45mm NATO,"Gas-operated, rotating bolt",3.6 kg,508 mm,790 mm,30,Austria,🇦🇹,1978,970 m/s,970,1800 J,1800,300 m,300,500 m,500,680-750 rpm,715
+AR08,FAMAS,Fusil d'Assaut de la Manufacture d'Armes de Saint-Étienne,Nexter,Assault Rifle,5.56x45mm NATO,Lever-delayed blowback,3.61 kg,488 mm,757 mm,25,France,🇫🇷,1978,925 m/s,925,1700 J,1700,300 m,300,450 m,450,900-1100 rpm,1000
+AR09,G36,Heckler & Koch G36,Heckler & Koch,Assault Rifle,5.56x45mm NATO,Short-stroke gas piston,3.63 kg,480 mm,999 mm,30,Germany,🇩🇪,1997,920 m/s,920,1650 J,1650,200-800 m,500,800 m,800,750 rpm,750
+AR10,HK416,Heckler & Koch HK416,Heckler & Koch,Assault Rifle,5.56x45mm NATO,Short-stroke gas piston,3.12 kg,264 mm,797 mm,30,Germany,🇩🇪,2004,917 m/s,917,1700 J,1700,300 m,300,400 m,400,700-900 rpm,800
+P01,Glock 19,Glock 19,Glock Ges.m.b.H.,Pistol,9x19mm Parabellum,Short recoil,0.67 kg,102 mm,187 mm,15,Austria,🇦🇹,1988,375 m/s,375,490 J,490,50 m,50,100 m,100,Semi-auto,40
+P02,Glock 17,Glock 17,Glock Ges.m.b.H.,Pistol,9x19mm Parabellum,Short recoil,0.71 kg,114 mm,204 mm,17,Austria,🇦🇹,1982,375 m/s,375,490 J,490,50 m,50,100 m,100,Semi-auto,40
+P03,Beretta M9,Beretta M9,Beretta,Pistol,9x19mm Parabellum,Short recoil,0.95 kg,125 mm,217 mm,15,Italy,🇮🇹,1985,381 m/s,381,500 J,500,50 m,50,100 m,100,Semi-auto,40
+P04,Desert Eagle,Magnum Research Desert Eagle,IMI / Magnum Research,Pistol,.50 AE,Gas-operated,1.9 kg,152 mm,273 mm,7,USA / Israel,🇺🇸🇮🇱,1983,470 m/s,470,2000 J,2000,200 m,200,400 m,400,Semi-auto,30
+P05,Colt M1911,Colt Government Model M1911,Colt,Pistol,.45 ACP,Short recoil,1.1 kg,127 mm,210 mm,7,USA,🇺🇸,1911,250 m/s,250,480 J,480,50 m,50,100 m,100,Semi-auto,40
+P06,SIG P320,SIG Sauer P320,SIG Sauer,Pistol,9x19mm Parabellum,Short recoil,0.83 kg,120 mm,203 mm,17,Germany / USA,🇩🇪🇺🇸,2014,360 m/s,360,460 J,460,50 m,50,100 m,100,Semi-auto,45
+P07,Walther PPK,Walther Polizei Pistole Kriminal,Walther,Pistol,.380 ACP,Straight blowback,0.59 kg,83 mm,155 mm,6,Germany,🇩🇪,1931,256 m/s,256,200 J,200,25 m,25,50 m,50,Semi-auto,30
+P08,CZ 75,Česká zbrojovka 75,CZUB,Pistol,9x19mm Parabellum,Short recoil,1.12 kg,120 mm,206 mm,16,Czech Republic,🇨🇿,1975,360 m/s,360,450 J,450,50 m,50,100 m,100,Semi-auto,40
+P09,Makarov PM,Pistolet Makarova,Izhevsk Mechanical Plant,Pistol,9x18mm Makarov,Straight blowback,0.73 kg,93.5 mm,161 mm,8,Soviet Union,🇷🇺,1951,315 m/s,315,300 J,300,50 m,50,100 m,100,Semi-auto,30
+P10,Smith & Wesson M&P 2.0,S&W Military & Police 2.0,Smith & Wesson,Pistol,9x19mm Parabellum,Short recoil,0.7 kg,108 mm,188 mm,17,USA,🇺🇸,2017,360 m/s,360,450 J,450,50 m,50,100 m,100,Semi-auto,45
+S01,Remington 870,Remington Model 870,Remington Arms,Shotgun,12 gauge,Pump-action,3.2 kg,470 mm,978 mm,4-7,USA,🇺🇸,1950,400 m/s,400,3000 J,3000,40 m,40,100 m,100,Pump,60
+S02,Mossberg 500,Mossberg 500,O.F. Mossberg & Sons,Shotgun,12 gauge,Pump-action,3.3 kg,470 mm,1000 mm,5-8,USA,🇺🇸,1960,400 m/s,400,3000 J,3000,40 m,40,100 m,100,Pump,60
+S03,SPAS-12,Special Purpose Automatic Shotgun,Franchi,Shotgun,12 gauge,Pump / Semi-auto,4.4 kg,460 mm,1041 mm,8,Italy,🇮🇹,1979,400 m/s,400,3000 J,3000,40 m,40,100 m,100,4 rounds/sec,240
+S04,Benelli M4,Benelli M4 Super 90,Benelli Armi SpA,Shotgun,12 gauge,Gas-operated semi-auto,3.8 kg,470 mm,889 mm,7,Italy,🇮🇹,1998,400 m/s,400,3000 J,3000,50 m,50,100 m,100,Semi-auto,120
+SMG01,MP5,Heckler & Koch MP5,Heckler & Koch,SMG,9x19mm Parabellum,Roller-delayed blowback,2.5 kg,225 mm,680 mm,30,Germany,🇩🇪,1966,400 m/s,400,600 J,600,200 m,200,400 m,400,800 rpm,800
+SMG02,UZI,Uzi Submachine Gun,Israel Military Industries,SMG,9x19mm Parabellum,"Blowback, open bolt",3.5 kg,260 mm,470 mm,25-32,Israel,🇮🇱,1954,400 m/s,400,600 J,600,100 m,100,200 m,200,600 rpm,600
+SMG03,P90,FN P90,FN Herstal,SMG,5.7x28mm,Blowback,2.6 kg,264 mm,505 mm,50,Belgium,🇧🇪,1990,715 m/s,715,540 J,540,200 m,200,400 m,400,900 rpm,900
+SMG04,MP7,Heckler & Koch MP7,Heckler & Koch,SMG,4.6x30mm,Short-stroke gas piston,1.9 kg,180 mm,638 mm,20-40,Germany,🇩🇪,1999,735 m/s,735,500 J,500,200 m,200,400 m,400,950 rpm,950
+SMG05,Kriss Vector,KRISS Vector,Kriss USA,SMG,.45 ACP,Delayed blowback (Super V System),2.7 kg,140 mm,617 mm,25,USA,🇺🇸,2006,300 m/s,300,500 J,500,50 m,50,150 m,150,1200 rpm,1200
+SN01,Barrett M82,Barrett M82A1,Barrett Firearms,Sniper Rifle,.50 BMG,Short recoil,14.0 kg,737 mm,1448 mm,10,USA,🇺🇸,1982,853 m/s,853,15000 J,15000,1800 m,1800,2500 m,2500,Semi-auto,20
+SN02,AWM,Arctic Warfare Magnum,Accuracy International,Sniper Rifle,.338 Lapua Magnum,Bolt-action,6.5 kg,686 mm,1230 mm,5,UK,🇬🇧,1996,936 m/s,936,6500 J,6500,1500 m,1500,2000 m,2000,Bolt-action,10
+SN03,Dragunov SVD,Snayperskaya Vintovka Dragunova,Izhmash,Sniper Rifle,7.62x54mmR,Short-stroke gas piston,4.3 kg,620 mm,1225 mm,10,Soviet Union,🇷🇺,1963,830 m/s,830,3300 J,3300,800 m,800,1200 m,1200,Semi-auto,30
+SN04,Remington 700,Remington Model 700,Remington Arms,Sniper Rifle,.308 Winchester,Bolt-action,3.5 kg,610 mm,1130 mm,4,USA,🇺🇸,1962,850 m/s,850,3500 J,3500,800 m,800,1000 m,1000,Bolt-action,10
+SN05,CheyTac M200,CheyTac Intervention M200,CheyTac USA,Sniper Rifle,.408 CheyTac,Bolt-action,14.1 kg,737 mm,1346 mm,7,USA,🇺🇸,2001,914 m/s,914,11000 J,11000,2300 m,2300,3000 m,3000,Bolt-action,10

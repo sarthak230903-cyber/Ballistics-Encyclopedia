@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" fill="none">
+  <rect width="800" height="300" fill="#111113"/>
+  <path d="M80 150H560V170H80V150Z" fill="#00ff88"/>
+  <rect x="560" y="142" width="120" height="16" rx="4" fill="#3b82f6"/>
+  <rect x="300" y="170" width="38" height="68" rx="5" fill="#00ff88"/>
+  <path d="M250 170C250 210 220 234 186 234" stroke="#00ff88" stroke-width="20"/>
+  <text x="40" y="40" fill="#fafafa" font-size="24" font-family="Arial">AK-47 Reference</text>
+</svg>

@@ -1,0 +1,22 @@
+# Next.js
+.next
+node_modules
+dist
+out
+coverage
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv
+venv/
+
+# Large generated files (TF.js embeddings — too big for git)
+public/gun-embeddings.json
+public/gun-images/
+
+# Streamlit cache
+.streamlit/secrets.toml
